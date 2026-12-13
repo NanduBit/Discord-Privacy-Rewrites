@@ -1,0 +1,17 @@
+{
+  "name": "discord-privacy-rewrites",
+  "private": true,
+  "version": "3.0.0",
+  "type": "module",
+  "scripts": {
+    "check": "node --check background.js && node --check popup.js && node --check lib/core.js && node --check lib/rewrite.js && node --check lib/storage.js && node --check lib/scopes.js",
+    "build": "echo 'No build step required. Load this folder as an unpacked extension.'",
+    "dev": "echo 'No dev server. Use chrome://extensions and Load unpacked.'",
+    "test": "node test/core.test.mjs && node test/rewrite.test.mjs"
+  },
+  "author": "Nandu (@nandubit)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nandubit/discord-privacy-rewrites.git"
+  }
+}

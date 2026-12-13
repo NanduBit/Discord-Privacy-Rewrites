@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Discord Privacy Rewrites",
+  "version": "3.0.0",
+  "description": "Strips privacy-invasive Discord OAuth scopes before you authorize an app.",
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "32": "icon32.png"
+    }
+  },
+  "permissions": [
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://discord.com/*",
+    "https://*.discord.com/*"
+  ],
+  "icons": {
+    "32": "icon32.png"
+  }
+}

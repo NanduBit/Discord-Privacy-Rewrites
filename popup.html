@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Discord OAuth Privacy Rewrites</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="logo" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3z" /></svg>
+      </div>
+      <div class="brand">
+        <h1>Privacy Rewrites</h1>
+        <div class="sub">Discord OAuth scope filter</div>
+      </div>
+      <label class="switch master" title="Pause or resume scope rewriting">
+        <input id="master" type="checkbox" role="switch" aria-label="Rewrites enabled" />
+        <span class="track"></span>
+      </label>
+    </header>
+
+    <div id="status" class="status">
+      <span class="dot"></span>
+      <span id="status-text">Loading…</span>
+    </div>
+
+    <div id="notice" class="notice hidden" role="status"></div>
+
+    <section class="card">
+      <div class="flow-head">
+        <div id="flow-title" class="flow-title">Checking this tab…</div>
+        <div id="flow-meta" class="sub"></div>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><b id="stat-requested">0</b><span>Requested</span></div>
+        <div class="stat removed"><b id="stat-removed">0</b><span>Removed</span></div>
+        <div class="stat sent"><b id="stat-sent">0</b><span>Sent</span></div>
+      </div>
+
+      <div class="label">Removed by extension <i>tap + to restore</i></div>
+      <div id="removed" class="chips"></div>
+
+      <div class="label">Currently requested <i>× removes and blocks</i></div>
+      <div id="current" class="chips"></div>
+
+      <div class="addrow">
+        <select id="add-select" aria-label="Scope to add"></select>
+        <button id="add-btn" class="btn primary" type="button">Add</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <details id="prefs" class="prefs">
+        <summary>
+          <span>Default preferences</span>
+          <span id="prefs-count" class="prefs-count"></span>
+        </summary>
+        <div class="prefs-body">
+          <input id="search" type="search" placeholder="Filter…" aria-label="Filter scopes" />
+          <div id="groups"></div>
+          <footer class="legend">
+            <span><em class="tag ban">?</em> may break apps</span>
+            <span><em class="tag warn">!</em> recommended to block</span>
+            <span class="legend-note">Switch on = blocked</span>
+          </footer>
+        </div>
+      </details>
+    </section>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
