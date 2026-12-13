@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Discord Privacy Rewrites
 // @namespace    https://github.com/nandubit
-// @version      3.0.0
+// @version      3.0.1
 // @description  Strips privacy-invasive scopes from Discord OAuth authorize pages before they load, with a panel to manage them per request.
 // @author       Nandu (@nandubit)
 // @homepageURL  https://github.com/nandubit/discord-privacy-rewrites
