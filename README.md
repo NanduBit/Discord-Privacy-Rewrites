@@ -1,4 +1,12 @@
-# Discord Privacy Rewrites
+<p align="center">
+  <img src="icon32.png" width="160" alt="Discord Privacy Rewrites Logo" />
+</p>
+
+<h1 align="center">Discord Privacy Rewrites</h1>
+
+<p align="center">
+  <strong>Take control of your Discord OAuth permissions.</strong>
+</p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/9b040f68-9bb5-4b5a-a197-43040d182b13" width="32%" alt="Extension screenshot 1" />
@@ -12,26 +20,48 @@
 
 Removes privacy-invasive OAuth scopes from Discord authorization requests before you approve them.
 
-Version 3.0 is a complete rewrite of the popup, storage layer, and background worker. Also available as a Tampermonkey userscript.
+Version 3.0 is a complete rewrite of the popup, storage layer, and background worker. Also available as a Chrome extension.
 
-## Download
+## Installation
+
+### Greasy Fork (Recommended)
+
+Install Discord Privacy Rewrites directly through Greasy Fork.
 
 <p align="center">
-  <a href="https://github.com/NanduBit/Discord-Privacy-Rewrites/archive/refs/heads/main.zip">
-    <strong>⬇ Download Extension (ZIP)</strong>
+  <a href="https://greasyfork.org/en/scripts/610647-discord-privacy-rewrites">
+    <strong>🛡 Install from Greasy Fork</strong>
   </a>
 </p>
 
-Download the latest source directly from the repository.
+1. Install a compatible userscript manager:
+   - [Tampermonkey](https://www.tampermonkey.net/)
+   - [Violentmonkey](https://violentmonkey.github.io/)
+2. Visit the [Discord Privacy Rewrites Greasy Fork page](https://greasyfork.org/en/scripts/610647-discord-privacy-rewrites).
+3. Click **Install this script**.
+4. Confirm the installation in your userscript manager.
+5. Visit a Discord OAuth authorization page.
 
-## Installation (Chrome / Chromium / Edge)
+A **🛡 Scopes** button appears in the top-right corner.
+
+For additional guidance, visit the [Greasy Fork post-install page](https://greasyfork.org/en/scripts/610647-discord-privacy-rewrites/post-install).
+
+### Chrome / Chromium / Edge Extension
+
+Prefer a browser extension instead of a userscript?
+
+<p align="center">
+  <a href="https://github.com/NanduBit/Discord-Privacy-Rewrites/archive/refs/heads/main.zip">
+    <strong>⬇ Download Chrome Extension (ZIP)</strong>
+  </a>
+</p>
 
 1. Download the [Extension ZIP](https://github.com/NanduBit/Discord-Privacy-Rewrites/archive/refs/heads/main.zip).
 2. Extract the downloaded ZIP file.
-3. Open `chrome://extensions` in your browser.
+3. Open `chrome://extensions`.
 4. Enable **Developer mode**.
 5. Click **Load unpacked**.
-6. Select the extracted `Discord-Privacy-Rewrites-main` folder (the folder containing `manifest.json`).
+6. Select the extracted `Discord-Privacy-Rewrites-main` folder containing `manifest.json`.
 
 The extension is now installed.
 
@@ -63,28 +93,25 @@ The extension is now installed.
 ## Usage
 
 1. Open a Discord authorization link (`https://discord.com/oauth2/authorize?...`).
-2. Open the extension popup.
+2. Open the extension popup or userscript panel.
 3. Use **Default preferences** to choose which scopes to block by default.
 4. Use **Currently requested** and **Removed** to adjust this one request.
 
 For best results, de-authorize existing apps first, then re-authorize them with your preferred scopes.
 
-## Tampermonkey userscript
+## Features
 
-The userscript provides the same functionality without installing the browser extension.
-
-1. Install [Tampermonkey](https://www.tampermonkey.net/) or Violentmonkey.
-2. Open the `.user.js` file in your browser.
-3. Confirm the installation prompt.
-4. Visit a Discord authorization page.
-
-A **🛡 Scopes** button appears in the top-right corner.
-
-The userscript runs at `document-start`, so it can rewrite scopes before Discord's page renders. Preferences are stored in the userscript manager's storage and apply across Discord tabs.
+- Automatically filters configured OAuth scopes.
+- Interactive scope controls.
+- Per-request scope adjustments.
+- Customizable default preferences.
+- Persistent preferences.
+- Per-tab request history.
+- No telemetry or external tracking.
 
 ## Permissions
 
-**Extension**
+**Chrome Extension**
 
 - `tabs`: Reads Discord authorization tab URLs and updates them.
 - `storage`: Stores preferences and per-tab snapshots.
@@ -92,7 +119,7 @@ The userscript runs at `document-start`, so it can rewrite scopes before Discord
 
 **Userscript**
 
-- Runs only on Discord authorization URL patterns.
+- Runs on Discord authorization URL patterns.
 - Uses `GM_getValue` and `GM_setValue` for preferences.
 - Uses `unsafeWindow` to hook `history.pushState` for single-page navigations.
 
