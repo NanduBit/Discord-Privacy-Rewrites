@@ -1,5 +1,11 @@
 # Discord Privacy Rewrites
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9b040f68-9bb5-4b5a-a197-43040d182b13" width="32%" alt="Extension screenshot 1" />
+  <img src="https://github.com/user-attachments/assets/6bdb7c67-fd6c-4bf8-a500-450eae96b907" width="32%" alt="Extension screenshot 2" />
+  <img src="https://github.com/user-attachments/assets/43b9e5d4-adec-4e0f-b9f7-7ce0fb0f8669" width="32%" alt="Extension screenshot 3" />
+</p>
+
 Removes privacy-invasive OAuth scopes from Discord authorization requests before you approve them.
 
 This version (3.0) is a rewrite of the popup, the storage layer, and the background worker. It is also available as a Tampermonkey userscript; see [Userscript](#tampermonkey-userscript).
