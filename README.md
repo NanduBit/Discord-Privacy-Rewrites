@@ -7,14 +7,19 @@
 <p align="center">
   <strong>Take control of your Discord OAuth permissions.</strong>
 </p>
+<img width="1280" height="800" alt="79103" src="https://github.com/user-attachments/assets/dc8a6ed2-7bf7-4a57-9f77-69601bee11f0" />
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/9b040f68-9bb5-4b5a-a197-43040d182b13" width="32%" alt="Extension screenshot 1" />
-  <img src="https://github.com/user-attachments/assets/6bdb7c67-fd6c-4bf8-a500-450eae96b907" width="32%" alt="Extension screenshot 2" />
-  <img src="https://github.com/user-attachments/assets/43b9e5d4-adec-4e0f-b9f7-7ce0fb0f8669" width="32%" alt="Extension screenshot 3" />
-</p>
+<details>
+  <summary>Screenshots (Click to expand)</summary>
 
-<p align="center">
+  <p align="center">
+    <img src="https://github.com/user-attachments/assets/9b040f68-9bb5-4b5a-a197-43040d182b13" width="32%" alt="Extension screenshot 1" />
+    <img src="https://github.com/user-attachments/assets/6bdb7c67-fd6c-4bf8-a500-450eae96b907" width="32%" alt="Extension screenshot 2" />
+    <img src="https://github.com/user-attachments/assets/43b9e5d4-adec-4e0f-b9f7-7ce0fb0f8669" width="32%" alt="Extension screenshot 3" />
+  </p>
+
+</details>
+
   <strong>Take control of your Discord OAuth permissions.</strong>
 </p>
 
