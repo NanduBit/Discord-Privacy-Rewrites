@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="icon32.png" width="160" alt="Discord Privacy Rewrites Logo" />
+  <img src="icon32.png" width="90" height="90" alt="Discord Privacy Rewrites Logo" />
 </p>
 
 <h1 align="center">Discord Privacy Rewrites</h1>
@@ -145,7 +145,8 @@ Everything runs locally in your browser.
 
 ## Credits
 
-Made with ❤️ by [Nandu](https://github.com/nandubit) ([@nandubit](https://github.com/nandubit)).
+Made with ❤️ by [Nandu](https://github.com/nandubit)
+Successor to [discord-oauth-privacy-rewrites](https://github.com/shi-gg/discord-oauth-privacy-rewrites)
 
 ## License
 
