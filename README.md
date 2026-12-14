@@ -145,9 +145,10 @@ Everything runs locally in your browser.
 
 ## Credits
 
-Made with ❤️ by [Nandu](https://github.com/nandubit)
-Successor to [discord-oauth-privacy-rewrites](https://github.com/shi-gg/discord-oauth-privacy-rewrites)
+* Made with ❤️ by [Nandu](https://github.com/nandubit)
+* Successor to [discord-oauth-privacy-rewrites](https://github.com/shi-gg/discord-oauth-privacy-rewrites)
 
 ## License
 
-Distributed under the **MIT License**. See [LICENSE](LICENSE) for details.
+* Distributed under the **MIT License**.
+* See [LICENSE](LICENSE) for details.
