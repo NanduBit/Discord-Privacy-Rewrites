@@ -29,6 +29,34 @@ Version 3.0 is a complete rewrite of the popup, storage layer, and background wo
 
 ## Installation
 
+### FireFox Extention  / Edge Extention / Chrome (Mannual)
+
+#### Edge
+```PENDING REVIEW```
+
+#### FireFox(even Mobile Firefox)
+```PENDING REVIEW```
+
+#### Chrome (Manual)
+[Why is it not available in Chrome Web Store?](#why-is-this-extension-not-on-the-chrome-web-store)
+
+Prefer a browser extension instead of a userscript?
+
+<p align="center">
+  <a href="https://github.com/NanduBit/Discord-Privacy-Rewrites/archive/refs/heads/main.zip">
+    <strong>⬇ Download Chrome Extension (ZIP)</strong>
+  </a>
+</p>
+
+1. Download the [Extension ZIP](https://github.com/NanduBit/Discord-Privacy-Rewrites/archive/refs/heads/main.zip).
+2. Extract the downloaded ZIP file.
+3. Open `chrome://extensions`.
+4. Enable **Developer mode**.
+5. Click **Load unpacked**.
+6. Select the extracted `Discord-Privacy-Rewrites-main` folder containing `manifest.json`.
+
+The extension is now installed.
+
 ### Greasy Fork (Recommended)
 
 Install Discord Privacy Rewrites directly through Greasy Fork.
@@ -51,24 +79,18 @@ A **🛡 Scopes** button appears in the top-right corner.
 
 For additional guidance, visit the [Greasy Fork post-install page](https://greasyfork.org/en/scripts/610647-discord-privacy-rewrites/post-install).
 
-### Chrome / Chromium / Edge Extension
 
-Prefer a browser extension instead of a userscript?
+## Why is this extension not on the Chrome Web Store?
 
-<p align="center">
-  <a href="https://github.com/NanduBit/Discord-Privacy-Rewrites/archive/refs/heads/main.zip">
-    <strong>⬇ Download Chrome Extension (ZIP)</strong>
-  </a>
-</p>
+The Chrome Web Store charges a developer registration fee, and I don't have the money to pay it. Because of that, this extension is distributed directly from GitHub and through the Edge and Firefox add-on stores instead. The code is the same across browsers, so you can install it yourself using the steps in the Installation sections above.
 
-1. Download the [Extension ZIP](https://github.com/NanduBit/Discord-Privacy-Rewrites/archive/refs/heads/main.zip).
-2. Extract the downloaded ZIP file.
-3. Open `chrome://extensions`.
-4. Enable **Developer mode**.
-5. Click **Load unpacked**.
-6. Select the extracted `Discord-Privacy-Rewrites-main` folder containing `manifest.json`.
+If you find this extension useful and want to support its development, you can send a donation through UPI:
 
-The extension is now installed.
+**UPI ID:** `nandufr@fam`
+
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=upi%3A%2F%2Fpay%3Fpa%3Dnandufr%40fam%26pn%3DNandu%26cu%3DINR" alt="UPI QR code for nandufr@fam" width="120" height="120">
+
+Thank you for your support!
 
 ## What changed in 3.0
 
