@@ -34,7 +34,7 @@ Version 3.0 is a complete rewrite of the popup, storage layer, and background wo
 #### Edge
 ```PENDING REVIEW```
 
-#### FireFox(even Mobile Firefox)
+#### FireFox (Even Mobile Firefox)
 ```PENDING REVIEW```
 
 #### Chrome (Manual)
