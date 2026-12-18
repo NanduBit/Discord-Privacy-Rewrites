@@ -8,6 +8,11 @@
   <strong>Take control of your Discord OAuth permissions.</strong>
 </p>
 <img width="1280" height="800" alt="79103" src="https://github.com/user-attachments/assets/dc8a6ed2-7bf7-4a57-9f77-69601bee11f0" />
+<p align="center">
+  <a href="https://greasyfork.org/en/scripts/610647-discord-privacy-rewrites">
+    <img src="https://img.shields.io/badge/Greasy%20Fork-Discord%20Privacy%20Rewrites-16a36a?style=for-the-badge&logo=greasyfork&logoColor=white" alt="Discord Privacy Rewrites on Greasy Fork">
+  </a>
+</p>
 
 <details>
   <summary>Screenshots (Click to expand)</summary>
